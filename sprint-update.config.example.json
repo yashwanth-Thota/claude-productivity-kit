@@ -1,0 +1,15 @@
+{
+  "user": {
+    "name": "Your Name",
+    "email": "your.name@yourcompany.com",
+    "github_login": "your-github-login",
+    "slack_dm_greeting": "Here's your sprint performance summary, ready to copy into your perf doc 👇"
+  },
+  "github_org": "YourOrg",
+  "goals_doc_file_id": "YOUR_GOOGLE_DRIVE_FILE_ID",
+  "sprint": {
+    "anchor_end_friday": "2026-06-20",
+    "cadence_days": 14,
+    "lookback_days": 14
+  }
+}

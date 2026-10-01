@@ -1,0 +1,72 @@
+# Session data — never commit
+projects/
+session-contracts/
+paste-images/
+voice-transcripts.jsonl
+discernment-log.jsonl
+active-session-id
+pomodoro-signal.json
+pomodoro-state.json
+daily-brief-signal.json
+session-3p-seen.jsonl
+history_backups/
+session-replays/
+
+# Vector/FTS databases — built locally, not tracked
+sessions.db
+sessions.db-shm
+sessions.db-wal
+knowledge.db
+knowledge.db-shm
+knowledge.db-wal
+mental-model.db
+memory/
+
+# Memory knowledge-graph dump (generated daily from the stores)
+memory-graph.json
+
+# Retry-recovery pending state (transient)
+retry-pending/
+
+# Secrets / env
+*.env
+.env
+
+# macOS
+.DS_Store
+
+# Personal settings — copy from settings.example.json and fill in your values
+settings.json
+settings.local.json
+
+# Runtime / cache files
+*.jsonl
+history.jsonl
+stats-cache.json
+smart-compact.config.json
+sprint-update.config.json
+mcp-needs-auth-cache.json
+voice-menubar-settings.json
+voice-session-id
+policy-limits.json
+statsig/
+cache/
+backups/
+debug/
+downloads/
+shell-snapshots/
+file-history/
+ide/
+plans/
+sessions/
+plugins/cache/
+plugins/data/
+
+# code-index databases (per-repo, regenerable)
+code-index.db
+
+# encrypted secrets vault (never commit)
+secrets.db
+
+# shared agent scratchpad (local coordination)
+agent-scratch.db
